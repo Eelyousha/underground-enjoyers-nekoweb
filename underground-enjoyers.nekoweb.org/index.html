@@ -1,32 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Nekoweb site!</title>
-    <style>
-        body {
-            font-family: sans-serif;
-        }
-    </style>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Underground Enjoyers — Twitch streamers community">
+	<title>Underground Enjoyers</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="catalog.css">
 </head>
 <body>
-    <div>
-        <p>
-            This is <b>your</b> page! Fill it up with your content!!!!
-        </p>
-        <p>
-            Helpful resources:
-            <ul>
-                <li><a href="https://www.w3schools.com/html/">HTML tutorial (W3Schools)</a></li>
-                <li><a href="https://www.w3schools.com/css/">CSS tutorial (W3Schools)</a></li>
-                <li><a href="https://www.w3schools.com/js/">JavaScript tutorial (W3Schools)</a></li>
-                <li><a href="https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web">Getting started with the web by Mozilla</a></li>
-                <li>Press F12 (or right-click and select "Inspect" in most browsers) to open the developer tools and see the page source. This is a great way to look how other pages are made. It's also <i>very</i> useful while creating your own page.</li>
-            </ul>
-        </p>
-        <a href="https://nekoweb.org/"><img src="https://nekoweb.org/assets/buttons/button5.gif"></a>
-    </div>
+	<div class="page-wrapper">
+		<header class="site-header">
+			<h1 class="site-title">Underground Enjoyers</h1>
+			<p class="site-subtitle">a twitch streamers community</p>
+			<a class="twitch-link" href="https://www.twitch.tv/team/underground_enjoyers" target="_blank" rel="noopener noreferrer">&#9654; twitch team</a>
+		</header>
+		<main>
+			<div id="catalog-grid"></div>
+		</main>
+		<footer class="site-footer">
+			<p>want in? add yourself to <a class="footer-link" href="https://github.com/Eelyousha/underground-enjoyers-nekoweb" target="_blank" rel="noopener noreferrer">participants.jsonc</a></p>
+			<p class="footer-contact">contact: <a class="footer-link" href="mailto:qubelord777@gmail.com">qubelord777@gmail.com</a></p>
+		</footer>
+	</div>
+	<script src="catalog.js"></script>
 </body>
 </html>
