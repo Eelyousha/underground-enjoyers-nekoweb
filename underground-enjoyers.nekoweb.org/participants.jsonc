@@ -1,0 +1,25 @@
+// https://trewega.nekoweb.org/
+// https://snowflakelynxie.nekoweb.org/
+// https://wocchip.nekoweb.org/
+// https://pera-el.nekoweb.org/
+
+{
+    "participants": [
+        {
+            "name": "Trewega",
+            "url": "https://trewega.nekoweb.org/"
+        },
+        {
+            "name": "Snowflakelynxie",
+            "url": "https://snowflakelynxie.nekoweb.org/"
+        },
+        {
+            "name": "Wocchip",
+            "url": "https://wocchip.nekoweb.org/"
+        },
+        {
+            "name": "Pera-el",
+            "url": "https://pera-el.nekoweb.org/"
+        }
+    ]
+}
